@@ -1,0 +1,7 @@
+# PC side: talk to the USB-CAN adapter, replay traffic, dashboard
+python-can>=4.4
+pyserial>=3.5
+numpy
+pandas
+pyarrow
+cryptography>=42       # ECDH provisioning (security_demo.py), firmware signing

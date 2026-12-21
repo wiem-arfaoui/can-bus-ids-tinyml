@@ -1,0 +1,202 @@
+Replaying correlated_signal_attack_1 (81,262 frames, 33.1 s)...
+[   9.73 s] ALERT   forged wheel speeds [value never seen in normal traffic]; wheel speeds [value never seen in normal traffic]  (p=99%)
+
+=== correlated_signal_attack_1: 81,262 frames in 33.1 s, 2087 forged ===
+  attack detected (ALERT): YES, 118 ms after the first forged frame
+  described as: forged wheel speeds [value never seen in normal traffic]; wheel speeds [value never seen in normal traffic]
+  false incidents (outside the attack): 0 ALERT, 0 WARNING
+  Nucleo: up to 2497 frames/s, detector CPU max 15.8%, queue max 8, overflow 0, CAN errors 0
+  replay timing: 99% of frames sent within 0.04 ms of their recorded time
+Replaying correlated_signal_attack_1_masquerade (79,176 frames, 33.1 s)...
+[   9.73 s] ALERT   forged wheel speeds [value never seen in normal traffic]; wheel speeds [value never seen in normal traffic]  (p=99%)
+
+=== correlated_signal_attack_1_masquerade: 79,176 frames in 33.1 s, 2087 forged ===
+  attack detected (ALERT): YES, 126 ms after the first forged frame
+  described as: forged wheel speeds [value never seen in normal traffic]; wheel speeds [value never seen in normal traffic]
+  false incidents (outside the attack): 0 ALERT, 0 WARNING
+  Nucleo: up to 2397 frames/s, detector CPU max 15.2%, queue max 7, overflow 0, CAN errors 0
+  replay timing: 99% of frames sent within 0.04 ms of their recorded time
+Replaying fuzzing_attack_1 (49,342 frames, 20.3 s)...
+[   5.13 s] ALERT   unknown CAN ID 0x48D: frame from a device that does not belong on this bus (fuzzing / injection)  (p=0%)
+
+=== fuzzing_attack_1: 49,342 frames in 20.3 s, 592 forged ===
+  attack detected (ALERT): YES, 99 ms after the first forged frame
+  described as: unknown CAN ID 0x48D: frame from a device that does not belong on this bus (fuzzing / injection)
+  false incidents (outside the attack): 0 ALERT, 0 WARNING
+  Nucleo: up to 2577 frames/s, detector CPU max 15.3%, queue max 2, overflow 0, CAN errors 0
+  replay timing: 99% of frames sent within 0.07 ms of their recorded time
+Replaying max_engine_coolant_temp_attack (61,923 frames, 25.9 s)...
+[  20.85 s] ALERT   forged 0x4E7 arriving faster than normal (extra frames injected)  (p=1%)
+
+=== max_engine_coolant_temp_attack: 61,923 frames in 25.9 s, 43 forged ===
+  attack detected (ALERT): YES, 507 ms after the first forged frame
+  described as: forged 0x4E7 arriving faster than normal (extra frames injected)
+  false incidents (outside the attack): 0 ALERT, 0 WARNING
+  Nucleo: up to 2401 frames/s, detector CPU max 15.2%, queue max 9, overflow 0, CAN errors 0
+  replay timing: 99% of frames sent within 0.04 ms of their recorded time
+Replaying max_engine_coolant_temp_attack_masquerade (61,881 frames, 25.9 s)...
+
+=== max_engine_coolant_temp_attack_masquerade: 61,881 frames in 25.9 s, 43 forged ===
+  attack detected (ALERT): NO
+  false incidents (outside the attack): 0 ALERT, 0 WARNING
+  Nucleo: up to 2396 frames/s, detector CPU max 15.2%, queue max 8, overflow 0, CAN errors 0
+  replay timing: 99% of frames sent within 0.04 ms of their recorded time
+Replaying max_speedometer_attack_1 (213,397 frames, 88.0 s)...
+[  42.82 s] ALERT   forged speedometer (vehicle speed) [value never seen in normal traffic]; 0x0D0 arriving faster than normal (extra frames injected)  (p=99%)
+
+=== max_speedometer_attack_1: 213,397 frames in 88.0 s, 2445 forged ===
+  attack detected (ALERT): YES, 65 ms after the first forged frame
+  described as: forged speedometer (vehicle speed) [value never seen in normal traffic]; 0x0D0 arriving faster than normal (extra frames injected)
+  false incidents (outside the attack): 0 ALERT, 0 WARNING
+  Nucleo: up to 2514 frames/s, detector CPU max 15.9%, queue max 8, overflow 0, CAN errors 0
+  replay timing: 99% of frames sent within 0.04 ms of their recorded time
+Replaying max_speedometer_attack_1_masquerade (210,953 frames, 88.0 s)...
+[  42.81 s] ALERT   forged speedometer (vehicle speed) [value never seen in normal traffic]  (p=99%)
+
+=== max_speedometer_attack_1_masquerade: 210,953 frames in 88.0 s, 2445 forged ===
+  attack detected (ALERT): YES, 64 ms after the first forged frame
+  described as: forged speedometer (vehicle speed) [value never seen in normal traffic]
+  false incidents (outside the attack): 0 ALERT, 0 WARNING
+  Nucleo: up to 2413 frames/s, detector CPU max 15.3%, queue max 7, overflow 0, CAN errors 0
+  replay timing: 99% of frames sent within 0.04 ms of their recorded time
+Replaying reverse_light_off_attack_1 (67,902 frames, 28.1 s)...
+[  17.15 s] ALERT   forged reverse light / gear state [contradicts gear selector (found by the pair search)]; 0x0D0 arriving faster than normal (extra frames injected)  (p=99%)
+
+=== reverse_light_off_attack_1: 67,902 frames in 28.1 s, 673 forged ===
+  attack detected (ALERT): YES, 135 ms after the first forged frame
+  described as: forged reverse light / gear state [contradicts gear selector (found by the pair search)]; 0x0D0 arriving faster than normal (extra frames injected)
+  false incidents (outside the attack): 0 ALERT, 0 WARNING
+  Nucleo: up to 2493 frames/s, detector CPU max 15.8%, queue max 10, overflow 0, CAN errors 0
+  replay timing: 99% of frames sent within 0.04 ms of their recorded time
+Replaying reverse_light_off_attack_1_masquerade (67,230 frames, 28.1 s)...
+[  17.15 s] ALERT   forged reverse light / gear state [contradicts gear selector (found by the pair search)]  (p=99%)
+
+=== reverse_light_off_attack_1_masquerade: 67,230 frames in 28.1 s, 673 forged ===
+  attack detected (ALERT): YES, 139 ms after the first forged frame
+  described as: forged reverse light / gear state [contradicts gear selector (found by the pair search)]
+  false incidents (outside the attack): 0 ALERT, 0 WARNING
+  Nucleo: up to 2395 frames/s, detector CPU max 15.2%, queue max 10, overflow 0, CAN errors 0
+  replay timing: 99% of frames sent within 0.03 ms of their recorded time
+Replaying reverse_light_on_attack_1 (133,237 frames, 54.9 s)...
+[  19.57 s] ALERT   forged reverse light / gear state [contradicts gear selector (found by the pair search)]; 0x0D0 arriving faster than normal (extra frames injected)  (p=99%)
+
+=== reverse_light_on_attack_1: 133,237 frames in 54.9 s, 1992 forged ===
+  attack detected (ALERT): YES, 99 ms after the first forged frame
+  described as: forged reverse light / gear state [contradicts gear selector (found by the pair search)]; 0x0D0 arriving faster than normal (extra frames injected)
+  false incidents (outside the attack): 0 ALERT, 0 WARNING
+  Nucleo: up to 2497 frames/s, detector CPU max 15.8%, queue max 7, overflow 0, CAN errors 0
+  replay timing: 99% of frames sent within 0.04 ms of their recorded time
+Replaying reverse_light_on_attack_1_masquerade (131,246 frames, 54.9 s)...
+[  19.57 s] ALERT   forged reverse light / gear state [contradicts gear selector (found by the pair search)]  (p=99%)
+
+=== reverse_light_on_attack_1_masquerade: 131,246 frames in 54.9 s, 1992 forged ===
+  attack detected (ALERT): YES, 101 ms after the first forged frame
+  described as: forged reverse light / gear state [contradicts gear selector (found by the pair search)]
+  false incidents (outside the attack): 0 ALERT, 0 WARNING
+  Nucleo: up to 2399 frames/s, detector CPU max 15.2%, queue max 10, overflow 0, CAN errors 0
+  replay timing: 99% of frames sent within 0.05 ms of their recorded time
+Replaying ambient_dyno_drive_basic_short (1,063,624 frames, 444.8 s)...
+[ 145.33 s] WARNING unusual 0x6FC byte 0 [value never seen in normal traffic]; 0x6FC byte 7 [value never seen in normal traffic]  (p=99%)
+
+=== ambient_dyno_drive_basic_short: 1,063,624 frames in 444.8 s, 0 forged ===
+  false incidents (outside the attack): 0 ALERT, 1 WARNING
+  Nucleo: up to 2403 frames/s, detector CPU max 15.2%, queue max 8, overflow 0, CAN errors 0
+  replay timing: 99% of frames sent within 0.04 ms of their recorded time
+Replaying ambient_dyno_drive_benign_anomaly (771,519 frames, 456.5 s)...
+[   7.11 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[   9.12 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  10.02 s] ALERT   forged 0x577 byte 2 [contradicts 0x69E byte 2]  (p=99%)
+[  18.03 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  24.04 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  26.05 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  27.05 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  32.06 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  35.06 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  51.79 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  53.79 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  64.81 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  70.82 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  72.82 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  74.83 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  83.84 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  84.84 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  85.84 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  87.85 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  89.85 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  90.85 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  91.85 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  93.86 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  95.86 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  97.86 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[  99.87 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 102.87 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 106.88 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 113.79 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 115.79 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 116.79 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 119.80 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 125.81 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 132.82 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 136.83 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 137.83 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 148.85 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 149.85 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 171.69 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 172.69 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 173.69 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 176.70 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 191.22 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 258.25 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 260.25 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 264.26 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 266.26 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 267.27 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 270.27 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 272.28 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 276.18 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 279.19 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 282.20 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 285.20 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 287.21 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 289.21 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 291.21 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 293.22 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 296.22 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 299.23 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 304.24 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 306.24 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 308.25 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 311.26 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 312.26 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 314.26 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 317.27 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+[ 320.27 s] WARNING unusual 0x1E5 byte 4 [value never seen in normal traffic]; 0x1E5 byte 6 [value never seen in normal traffic]  (p=99%)
+
+=== ambient_dyno_drive_benign_anomaly: 771,519 frames in 456.5 s, 0 forged ===
+  false incidents (outside the attack): 1 ALERT, 66 WARNING
+  Nucleo: up to 2409 frames/s, detector CPU max 15.3%, queue max 16, overflow 0, CAN errors 0
+  replay timing: 99% of frames sent within 0.04 ms of their recorded time
+Replaying ambient_highway_street_driving_diagnostics (1,124,751 frames, 469.9 s)...
+[   3.45 s] WARNING unusual 0x26E byte 6 [value never seen in normal traffic]  (p=99%)
+
+=== ambient_highway_street_driving_diagnostics: 1,124,751 frames in 469.9 s, 0 forged ===
+  false incidents (outside the attack): 0 ALERT, 1 WARNING
+  Nucleo: up to 2403 frames/s, detector CPU max 15.2%, queue max 8, overflow 0, CAN errors 0
+  replay timing: 99% of frames sent within 0.04 ms of their recorded time
+
+recording                                  detected delay ms false A/W  CPU % overflow
+correlated_signal_attack_1                     True      118    0/0      15.8        0
+correlated_signal_attack_1_masquerade          True      126    0/0      15.2        0
+fuzzing_attack_1                               True       99    0/0      15.3        0
+max_engine_coolant_temp_attack                 True      507    0/0      15.2        0
+max_engine_coolant_temp_attack_masquerade     False     None    0/0      15.2        0
+max_speedometer_attack_1                       True       65    0/0      15.9        0
+max_speedometer_attack_1_masquerade            True       64    0/0      15.3        0
+reverse_light_off_attack_1                     True      135    0/0      15.8        0
+reverse_light_off_attack_1_masquerade          True      139    0/0      15.2        0
+reverse_light_on_attack_1                      True       99    0/0      15.8        0
+reverse_light_on_attack_1_masquerade           True      101    0/0      15.2        0
+ambient_dyno_drive_basic_short                 None     None    0/1      15.2        0
+ambient_dyno_drive_benign_anomaly              None     None    1/66     15.3        0
+ambient_highway_street_driving_diagnostics     None     None    0/1      15.2        0
+saved /home/khalils/Desktop/Projects/TinyML_Can_Bus_Intrusion_Detection/results/live_replay_test.json
