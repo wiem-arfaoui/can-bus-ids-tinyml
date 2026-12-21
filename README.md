@@ -49,7 +49,6 @@ honest-evaluation finding. Results: [`results/RESULTS.md`](results/RESULTS.md).
 | `pc/` | PC tools: CAN replay/attack script, dashboard |
 | `data/` | Dataset (not in git: download it yourself, see below) |
 | `results/` | Metrics, confusion matrices, data reports produced by the scripts |
-| `docs/` | Design documents |
 
 ## 1. Setup (Arch Linux)
 
